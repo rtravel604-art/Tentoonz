@@ -96,6 +96,7 @@ public:
   };
 
   void initUndo();
+  QString smoothSelectedStroke();
 
   void getNearestStrokeColumnIndexes(std::vector<int>& indexes, TPointD pos);
 
